@@ -4,6 +4,13 @@ code-based qr code generator
 
 Blatantly inspired by [QRBTF](https://qrbtf.com) and [Anthony Fu's QR Toolkit](https://qrcode.antfu.me).
 
+## Packages
+
+- [`packages/qrframe`](./packages/qrframe): the runtime. Render qrframe designs to SVG from any JS app.
+- [`packages/qrframe-mcp`](./packages/qrframe-mcp): an MCP server that lets AI agents design QR codes, look at them, and check that they scan.
+
+These use a new preset format. The website at the repository root still uses the old one; see [the format changes](./packages/qrframe/README.md#changes-from-the-qrframe-websites-preset-format).
+
 [Here's a post I wrote about crafting QR codes](https://kylezhe.ng/writes/crafting-qr-codes) that goes into deeper detail about how they work and ways to make them pretty.
 
 ## Examples

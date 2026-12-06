@@ -1,0 +1,37 @@
+{
+  "name": "qrframe-mcp",
+  "version": "0.1.0",
+  "description": "MCP server that lets AI agents design, render and scan-check QR codes with qrframe",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zhengkyl/qrframe.git",
+    "directory": "packages/qrframe-mcp"
+  },
+  "bin": {
+    "qrframe-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist/"
+  ],
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@resvg/resvg-js": "^2.6.2",
+    "jsqr": "^1.4.0",
+    "qrframe": "workspace:*",
+    "zod": "^4.6.7",
+    "zxing-wasm": "^3.1.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=22.15"
+  }
+}

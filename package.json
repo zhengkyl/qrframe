@@ -1,11 +1,14 @@
 {
-  "name": "qrframe",
+  "name": "qrframe-web",
+  "private": true,
   "type": "module",
   "scripts": {
     "dev": "vite dev",
     "build": "vite build",
     "start": "vite start",
-    "fmt": "oxfmt"
+    "fmt": "oxfmt",
+    "build:packages": "pnpm --filter \"./packages/*\" build",
+    "test": "pnpm --filter \"./packages/*\" test"
   },
   "dependencies": {
     "@codemirror/commands": "^6.10.4",

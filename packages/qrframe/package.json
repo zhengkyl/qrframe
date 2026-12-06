@@ -1,0 +1,41 @@
+{
+  "name": "qrframe",
+  "version": "0.1.0",
+  "description": "Runtime for qrframe QR code designs: define a design once, render it to SVG anywhere",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zhengkyl/qrframe.git",
+    "directory": "packages/qrframe"
+  },
+  "files": [
+    "dist/",
+    "presets/",
+    "types/"
+  ],
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./presets": {
+      "types": "./types/presets.d.ts",
+      "default": "./presets/index.js"
+    },
+    "./presets/*": {
+      "types": "./types/preset-module.d.ts",
+      "default": "./presets/*.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "furious-qr": "^3.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
